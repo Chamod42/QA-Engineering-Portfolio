@@ -40,3 +40,8 @@ My goal is to develop my skills and build a career as a QA Engineer.
 
 ## Author
 Chamod Bandara
+## Project Screenshot
+
+### SauceDemo Products Page
+
+![SauceDemo Products Page](Manual-Testing/Screenshots/SauceDemo_Products_Page.png)
