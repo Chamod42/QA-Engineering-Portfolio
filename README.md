@@ -44,4 +44,4 @@ Chamod Bandara
 
 ### SauceDemo Products Page
 
-![SauceDemo Products Page](Manual-Testing/Screenshots/SauceDemo_Products_Page.png)
+![SauceDemo Products Page](Manual-Testing/Test-Cases/Screenshots/SauceDemo_Products_Page.png.png)
